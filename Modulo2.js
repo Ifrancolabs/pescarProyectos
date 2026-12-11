@@ -1,0 +1,16 @@
+let nombreCliente = "Franco Gimenez";
+let telefonoCliente = "1161866855";
+let servicioSeleccionado = "Consulta General";
+let odontologoAsignado = "Dra. Maria Perez";
+let fechaCita = "2024-07-15";
+let diaSemana = "Lunes";
+let horaTurno = "10:30";
+let precioBase = 1000;
+let duracionMinutos = 30;
+let codigoCupon = "DESCUENTO10";
+let esClienteVIP = true;
+let odontologoAtiende = "Dra. Maria Perez";
+let cupoDisponible = 5;
+let descuento = 0.1;
+let precioFinal = precioBase - (precioBase * descuento);
+let turnoConfirmado = true;
